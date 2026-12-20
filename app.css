@@ -1,0 +1,123 @@
+/* additions for the Supabase version */
+.demobar{background:light-dark(#fff4d6,#3a3020);color:light-dark(#6b4e12,#f3dca0);text-align:center;font-size:14px;padding:8px 16px}
+.gate{max-width:520px;margin:10vh auto;text-align:center}
+.gate h2{font-size:44px;color:var(--lilac)}
+.gate .sub{font-family:"Frank Ruhl Libre",serif;color:var(--gold);font-size:22px;margin:6px 0 18px}
+.gate form{justify-content:center}.gate input{max-width:260px;text-align:center;letter-spacing:.08em}
+
+.daytabs-wrap{position:sticky;top:61px;z-index:15;background:light-dark(rgba(243,247,252,.9),rgba(19,18,42,.9));backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.daytabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding:8px 0}
+.daytabs button{border-radius:14px;min-height:52px;padding:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2;gap:1px}
+.daytabs button b{font-family:"Frank Ruhl Libre",serif;font-size:18px;font-weight:500}
+.daytabs button small{font-size:12px;color:var(--soft)}
+.daytabs button[aria-selected=true]{background:var(--lilac);color:#fff;border-color:transparent}
+.daytabs button[aria-selected=true] small{color:#ece6ff}
+.daytabs button.today{box-shadow:0 0 0 2px var(--gold) inset}
+.daytabs button.today b::after{content:" · היום";font-family:Assistant,sans-serif;font-size:12px;color:var(--gold);font-weight:700}
+.daytabs button[aria-selected=true].today b::after{color:#ffe7a6}
+
+.dayview{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:24px;align-items:start}
+.dv-vessel .vcap{text-align:center;color:var(--soft);font-size:14px;margin:8px 0}
+.dayhead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.dayhead h2{font-size:clamp(28px,4vw,38px)}
+.badge{font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px;background:var(--lilac2);color:var(--lilac)}
+.badge.open{background:light-dark(#e3f6ea,#1d3a2a);color:light-dark(#21784a,#8fe0b0)}
+.badge.closed{background:light-dark(#eeeef3,#2a2a3a);color:var(--soft)}
+.guidance{margin:16px 0 18px;font-family:"Frank Ruhl Libre",serif;font-size:22px;line-height:1.5;border-inline-start:3px solid var(--gold);padding:4px 16px 4px 0;color:var(--ink)}
+.guidance:empty{display:none}
+.lbl{display:block;font-weight:700;margin-bottom:6px}
+#myPrayer{min-height:120px;font-family:"Frank Ruhl Libre",serif;font-size:19px;resize:vertical}
+.dayclosed{color:var(--soft);font-style:italic}
+.h3{font-size:22px;margin-bottom:10px}
+.tiny{min-height:34px;font-size:13px;padding:0 14px;color:var(--soft);background:transparent;border-style:dashed;margin-top:4px}
+@media(max-width:820px){.dayview{grid-template-columns:minmax(0,1fr)}.dv-vessel{max-width:440px;margin:0 auto;width:100%}}
+@media(max-width:600px){.daytabs-wrap{top:96px}.daytabs button b{font-size:15px}.daytabs button.today b::after{content:""}}
+
+.atabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:16px}
+.atabs button{flex:none;border-radius:12px;font-weight:600;font-size:15px}
+.atabs button[aria-selected=true]{background:var(--lilac);color:#fff;border-color:transparent}
+.dayrows{display:grid;gap:10px;margin-top:10px}
+.dayrow{display:grid;grid-template-columns:7em minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.dayrow .nm{font-family:"Frank Ruhl Libre",serif;font-size:20px}
+.dayrow .meta{font-size:14px;color:var(--soft)}
+.dayrow .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.dayrow .acts button{min-height:38px;font-size:14px;padding:0 14px}
+@media(max-width:640px){.dayrow{grid-template-columns:minmax(0,1fr)}.dayrow .acts{justify-content:flex-start}}
+.detect{display:grid;gap:8px;max-height:420px;overflow:auto;padding:4px}
+.detect label{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;padding:6px 10px;border-radius:12px;border:1px solid var(--line)}
+.detect label.dup{opacity:.55}
+.detect input[type=text]{min-height:40px;padding:6px 12px;font-family:"Frank Ruhl Libre",serif}
+.detect input[type=checkbox]{width:22px;height:22px;accent-color:var(--lilac)}
+.detect .cnt{font-size:13px;color:var(--soft);white-space:nowrap}
+.private{border-color:light-dark(#d9c7f5,#4a3a7a);background:light-dark(#fbf8ff,#221d44)}
+.plist{display:grid;gap:10px;padding-inline-start:1.4em;margin:12px 0 0}
+.plist li{font-family:"Frank Ruhl Libre",serif;font-size:19px;line-height:1.6;padding:8px 12px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.guidgrid{display:grid;gap:10px}
+.guidgrid label{display:grid;grid-template-columns:6em minmax(0,1fr);gap:10px;align-items:center;font-weight:600}
+@media(max-width:600px){.guidgrid label{grid-template-columns:minmax(0,1fr)}}
+.alist{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.alist li{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:10px 14px;border-radius:14px;border:1px solid var(--line);background:var(--card)}
+.alist button{min-height:36px;font-size:14px}
+select{font:inherit;color:inherit;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:0 12px}
+.codebox{font-family:ui-monospace,monospace;font-size:26px;letter-spacing:.06em;text-align:center;padding:16px;border-radius:14px;background:var(--lilac2);border:1px dashed var(--lilac);direction:ltr;user-select:all}
+.modal .box.wide{max-width:760px;max-height:86vh;overflow:auto}
+.memwrap{margin:16px auto;max-width:520px}
+.memwrap canvas{width:100%;height:auto;border-radius:22px;background:#000;display:block}
+.foot{text-align:center;padding:10px 18px 40px}
+.linkbtn{background:none;border:0;color:var(--soft);text-decoration:underline;font-size:14px;min-height:36px}
+.wkwords{display:grid;gap:8px;margin:10px 0}
+.wkwords div{font-size:15px}.wkwords b{font-family:"Frank Ruhl Libre",serif}
+.wkprayer{white-space:pre-wrap;font-family:"Frank Ruhl Libre",serif;font-size:20px;line-height:1.7;padding:12px 16px;border-radius:14px;background:var(--lilac2)}
+
+/* members: single card like the sketch */
+#v-today{max-width:760px;padding-top:18px}
+.mcard{padding:26px 26px 18px}
+.mhead{text-align:center;padding-bottom:18px;margin-bottom:22px;border-bottom:1px solid var(--line)}
+.mhead h1{font-size:clamp(34px,6vw,44px);color:var(--lilac);font-weight:500}
+.mhead p{margin:10px auto 0;max-width:560px;font-size:clamp(16px,2.4vw,18px);line-height:1.6;color:var(--soft)}
+.mgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:start}
+.mtitle{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.mtitle h2{font-family:Assistant,sans-serif;font-weight:700;font-size:20px}
+.mtitle .badge{font-size:12px;padding:3px 10px}
+.mguide{background:var(--lilac2);border-radius:10px;padding:10px 14px;font-size:16px;margin-bottom:10px}
+.mguide:empty{display:none}
+#myPrayer{min-height:96px;font-family:Assistant,sans-serif;font-size:17px;border-radius:10px;resize:vertical}
+.mbtn{width:100%;border-radius:10px;margin-top:10px;min-height:46px}
+.mside .hint{margin-top:10px}
+.mlink{display:inline-block;margin-top:14px;color:var(--lilac);font-weight:700;text-decoration:none}
+.mframe{border:1px solid var(--line);border-radius:18px;padding:6px;background:var(--card)}
+.mwords{display:block;margin:8px auto 0;color:var(--lilac);text-decoration:none;font-weight:600}
+.mvessel .chips{justify-content:center;margin-top:8px}
+.mfoot{text-align:center;color:var(--soft);font-size:15px;margin:20px 0 0}
+.mdays{text-align:center;margin-top:16px}
+.pills{display:inline-flex;gap:4px;flex-wrap:wrap;justify-content:center}
+.pills button{min-height:38px;border:0;background:transparent;font-weight:700;font-size:15px;padding:0 14px;border-radius:999px;position:relative}
+.pills button[aria-selected=true]{background:var(--lilac);color:#fff}
+.pills button.today:not([aria-selected=true])::after{content:"";position:absolute;bottom:4px;left:50%;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--gold)}
+.pills button.done:not([aria-selected=true]){color:var(--lilac)}
+.mdays p{font-size:14px;color:var(--soft);margin:8px 0 0}
+@media(max-width:640px){.mgrid{grid-template-columns:minmax(0,1fr)}.mvessel{max-width:360px;margin:0 auto;width:100%}.mcard{padding:20px 16px 14px}}
+
+/* admin: management card under the member card */
+.acard{margin-top:26px;padding:20px 22px}
+.acard-h,.ahead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.acard-h h2{font-family:Assistant,sans-serif;font-weight:700;font-size:18px}
+.apill{font-size:12px;font-weight:700;color:var(--lilac);background:var(--lilac2);padding:3px 10px;border-radius:999px}
+.atiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 18px}
+.atile{display:grid;justify-items:start;gap:2px;text-align:start;border:0;background:transparent;border-radius:14px;padding:12px;min-height:0;color:var(--ink)}
+.atile svg{color:var(--lilac);margin-bottom:6px}
+.atile b{font-size:17px}.atile small{color:var(--soft);font-size:14px}
+.atile:hover{background:var(--lilac2)}
+.ahead h2{font-family:Assistant,sans-serif;font-weight:700;font-size:clamp(22px,4vw,28px);margin-inline-end:auto}
+.aback{text-decoration:none;color:var(--lilac);font-weight:700}
+#v-admin{max-width:900px}
+.vtext{text-align:center;margin-top:12px}
+.vtext h3{font-size:21px;color:var(--lilac);font-weight:500}
+.vtext p{margin:6px 0 0;font-size:14.5px;line-height:1.55;color:var(--soft)}
+.mtitle h2.big{font-size:clamp(26px,4.4vw,32px);color:var(--lilac);line-height:1.2}
+#dayBadge{display:none}
+#prayerForm #myPrayer{border:2px solid var(--lilac);min-height:110px;font-size:18px}
+#prayerForm #myPrayer:focus{box-shadow:0 0 0 4px var(--lilac2)}
+.mbtn{min-height:54px;font-size:18px}
+.mhead h1 .heart{width:.78em;height:.78em;fill:var(--lilac);vertical-align:-.06em;filter:drop-shadow(0 2px 6px rgba(125,98,196,.35))}
+.mhead{padding-bottom:14px}
